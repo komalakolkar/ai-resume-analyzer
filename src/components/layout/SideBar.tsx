@@ -7,13 +7,13 @@ const SideBar = () => {
           <NavLink to="/">Dashboard</NavLink>
         </li>
         <li>
-          <NavLink to="/">Upload Resume</NavLink>
+          <NavLink to="/upload">Upload Resume</NavLink>
         </li>
         <li>
-          <NavLink to="/">History</NavLink>
+          <NavLink to="/history">History</NavLink>
         </li>
         <li>
-          <NavLink to="/">Settings</NavLink>
+          <NavLink to="/settings">Settings</NavLink>
         </li>
       </ul>
     </aside>
