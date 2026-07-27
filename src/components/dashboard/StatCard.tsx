@@ -1,15 +1,28 @@
+
 interface StatCardProps{
-  title : string,
-  value  :string,
-  icon? : React.ReactNode
+  title : string;
+  value  :string | number;
+  icon? : React.ElementType;
+  color?:"green" | "red" | "orange" | "blue";
+  subtitle? : string;
+  className? : string;
+  onClick? : () => void;
 }
 
-const StatCard = ({title,value} : StatCardProps ) => {
+
+const StatCard = ({title,value,icon,color} : StatCardProps ) => {
+  const Icon = icon;
   return (
-    <div>
-      <h2>{title}</h2>
+   
+     <div className="stat-card">
+     <h2><span>{Icon && <Icon size = {28}/>}</span>{title}</h2>
       <p>{value}</p>
-    </div>
+      
+      <h4>{color}</h4>
+     </div>
+      
+     
+   
   )
 }
 

@@ -1,0 +1,23 @@
+.dashboard {
+  padding: 24px;
+}
+
+.dashboard-title {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
