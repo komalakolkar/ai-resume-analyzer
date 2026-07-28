@@ -1,3 +1,4 @@
+import "./StatCard.css"
 
 interface StatCardProps{
   title : string;

@@ -1,50 +1,24 @@
 import StatCard from "../components/dashboard/StatCard";
-import {
-  Award,
-  FileText,
-  Target,
-  History
-} from "lucide-react";
+
+import { useDashboard } from "../hooks/useDashboard";
 
 
-const stats = [
-  {
-    id :1,
-    title : "ATS Score",
-    value : "85%",
-    icon : Award,
-    color: "green"
-  },
-  {
-    id :2,
-    title  :"Resume Uploads",
-    value : "12",
-    icon : FileText,
-    color: "blue"
-  },
-  {
-    id :3,
-    title: "Job Matches" ,
-    value :"18",
-    icon: Target,
-    color: "orange"
-  },
-  {
-    id :4,
-    title : "Analysis History",
-    value :"45",
-    icon : History,
-    color : "red" 
-  }
-]
 
 const Dashboard = () => {
+  const {data,isLoading,error} = useDashboard();
+  if(isLoading){
+    return <h2>Loading Dashboard</h2>
+  }
+  if(error)
+  {
+    return <h2>Something went wrong</h2>
+  }
   return (
     <div className="dashboard">
       <h2 className="dashboard-title">Welcome to the AI Resume Analyzer</h2>
       <div className="dashboard-grid">
       {
-        stats.map((stat:any) => (
+        data?.map((stat) => (
           <StatCard
             key = {stat.id}
             title = {stat.title}
