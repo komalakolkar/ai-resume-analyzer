@@ -1,6 +1,7 @@
 import { useState } from "react";
-import UploadButton from "../components/upload/UploadButton";
+//import UploadButton from "../components/upload/UploadButton";
 import FileInfo from "../components/upload/FileInfo";
+import UploadBox from "../components/upload/UploadBox";
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 const ALLOWED_FILE_TYPES = [
@@ -30,8 +31,8 @@ const UploadResume = () => {
   }
   return (
     <div>
-      <UploadButton onFileSelect={handleFileSelect}/>
-      <FileInfo file = {selectedFile}/>
+      <UploadBox onFileSelect={handleFileSelect}/>
+      <FileInfo file = {selectedFile} onRemove = {() => setSelectFile(null)}/>
 
       {error && <p>{error}</p>}
     </div>

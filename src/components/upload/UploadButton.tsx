@@ -11,6 +11,7 @@ const UploadButton = ({ onFileSelect }: UploadButtonProps) => {
     if (file) {
       onFileSelect(file);
     }
+    event.target.value = "";
   };
 
   return (

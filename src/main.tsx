@@ -9,6 +9,7 @@ import "./styles/layout.css";
 import "./styles/header.css";
 import "./styles/sidebar.css";
 import "./styles/dashboard.css";
+import "./styles/upload.css"
 
 
 createRoot(document.getElementById('root')!).render(
